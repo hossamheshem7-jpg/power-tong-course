@@ -1,5 +1,9 @@
 # كورس مكثّف — كلابات القدرة (Power Tongs) للكيسنج والتيوبنج
 
+**الرابط المباشر:** <https://hossamheshem7-jpg.github.io/power-tong-course/>
+
+**ملف PDF مباشر:** <https://hossamheshem7-jpg.github.io/power-tong-course/power-tong-course.pdf>
+
 مادة تدريبية عربية (RTL) في صفحة واحدة + نسخة PDF جاهزة للطباعة، بشرح مبسّط ورسومات SVG توضيحية، وجدول أعطال شامل مع التشخيص والحل.
 
 ## الملفات
